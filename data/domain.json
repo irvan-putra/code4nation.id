@@ -1,17 +1,20 @@
 {
   "check": "domain",
-  "ran_at": "2026-12-07T17:36:54+07:00",
+  "ran_at": "2026-12-11T00:21:51+07:00",
+  "mode": "full",
   "status": "attention",
   "domain": {
     "domain": "code4nation.id",
-    "status": "failed",
     "note": "does not accept HTTPS (known, parked)",
     "https": false,
     "tls_error": "TimeoutError",
+    "tls_checked_at": "2026-12-11T00:21:51+07:00",
     "domain_expires": "2027-08-23",
-    "domain_days_left": 259,
+    "expiry_checked_at": "2026-12-11T00:21:51+07:00",
+    "domain_days_left": 255,
+    "status": "failed",
     "known": true
   },
-  "expected_interval_hours": 168,
-  "note": "TLS days-left and RDAP expiry, all public data. Registrar auto-renew state is not visible."
+  "expected_interval_hours": 720,
+  "note": "RDAP expiry, all public data. Registrar auto-renew state is not visible; the TLS probe of this parked domain is manual only."
 }
