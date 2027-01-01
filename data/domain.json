@@ -1,7 +1,7 @@
 {
   "check": "domain",
-  "ran_at": "2026-12-11T00:21:51+07:00",
-  "mode": "full",
+  "ran_at": "2027-01-01T16:39:45+07:00",
+  "mode": "expiry",
   "status": "attention",
   "domain": {
     "domain": "code4nation.id",
@@ -9,9 +9,7 @@
     "https": false,
     "tls_error": "TimeoutError",
     "tls_checked_at": "2026-12-11T00:21:51+07:00",
-    "domain_expires": "2027-08-23",
-    "expiry_checked_at": "2026-12-11T00:21:51+07:00",
-    "domain_days_left": 255,
+    "rdap_error": "TimeoutError",
     "status": "failed",
     "known": true
   },
